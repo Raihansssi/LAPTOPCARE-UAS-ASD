@@ -1,0 +1,9 @@
+id,idLaptop,kerusakan,biaya,status,teknisi
+S01,L01,Layar retak,150000,Selesai,Teknisi A
+S02,L02,Baterai drop,200000,Selesai,Teknisi B
+S03,L03,Keyboard rusak,250000,Selesai,Teknisi C
+S04,L04,Overheat,300000,Dikerjakan,Teknisi A
+S05,L05,SSD gagal,350000,Dikerjakan,Teknisi B
+S06,L06,Engsel patah,400000,Antre,-
+S07,L07,Tidak bisa cas,450000,Antre,-
+S08,L08,Instal ulang,500000,Antre,-
